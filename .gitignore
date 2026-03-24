@@ -1,0 +1,16 @@
+# =========================
+# Model files
+# =========================
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# =========================
+# Large dataset folders
+# =========================
+Final Dataset/
+Processed_Dataset/
